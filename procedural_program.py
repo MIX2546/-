@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+#ส่วนที่ 1
 
 def procedural_program():
     product_list = []
@@ -24,3 +24,4 @@ def procedural_program():
 
 if __name__ == "__main__":
     procedural_program()
+
