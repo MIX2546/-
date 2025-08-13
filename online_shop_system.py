@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+#ส่วนที่ 3
 import uuid
 
 class ProductOnline:
@@ -105,3 +105,4 @@ def online_shop_program():
 
 if __name__ == "__main__":
     online_shop_program()
+
