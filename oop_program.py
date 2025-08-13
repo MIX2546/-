@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+# ส่วนที่ 2
 
 class Product:
     def __init__(self, name, quantity):
@@ -30,3 +30,4 @@ def oop_program():
 
 if __name__ == "__main__":
     oop_program()
+
